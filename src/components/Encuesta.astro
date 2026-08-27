@@ -1,0 +1,106 @@
+---
+---
+
+<section id="encuesta" class="section survey-section">
+<h2>Encuesta</h2>
+<div class="survey-container">
+<div class="survey-intro">
+<p>Cuéntame sobre tu proyecto y te responderé con una propuesta base.</p>
+<form action="https://formspree.io/f/xdkqvlqd" method="POST" class="survey-form">
+<label for="name">Nombre</label>
+<input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required>
+
+<label for="email">Correo electrónico</label>
+<input id="email" name="email" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+
+<label for="service">¿Qué necesitas?</label>
+<select id="service" name="service" required>
+<option value="" disabled selected>Selecciona un servicio</option>
+<option value="front-end">Diseño front-end</option>
+<option value="back-end">Desarrollo back-end</option>
+<option value="integracion">Integración de sistemas</option>
+<option value="automatizacion">Automatización</option>
+</select>
+
+<label for="budget">Presupuesto estimado</label>
+<select id="budget" name="budget">
+<option value="por-definir">Por definir</option>
+<option value="inicial">Proyecto inicial</option>
+<option value="crecimiento">Proyecto de crecimiento</option>
+<option value="empresarial">Proyecto empresarial</option>
+</select>
+
+<label for="message">Cuéntame sobre tu proyecto</label>
+<textarea id="message" name="message" rows="5" placeholder="Objetivos, fechas y detalles importantes" required></textarea>
+
+<button type="submit" class="survey-link">Enviar encuesta</button>
+</form>
+</div>
+</div>
+</section>
+
+<style>
+.survey-form {
+display: grid;
+gap: 10px;
+margin-top: 28px;
+text-align: left;
+}
+
+.survey-form label {
+color: #ffffff;
+font-size: 0.9rem;
+font-weight: 700;
+}
+
+.survey-form input,
+.survey-form select,
+.survey-form textarea {
+width: 100%;
+box-sizing: border-box;
+border: 1px solid rgba(100, 210, 120, 0.24);
+border-radius: 14px;
+padding: 13px 15px;
+background: rgba(35, 85, 48, 0.58);
+backdrop-filter: blur(12px);
+color: #ffffff;
+font: inherit;
+margin-bottom: 8px;
+box-shadow: inset 0 1px 0 rgba(180, 255, 190, 0.08);
+}
+
+.survey-form select option {
+background: #12351d;
+color: #ffffff;
+}
+
+.survey-form select option:checked {
+background: #4d9d5c;
+color: #ffffff;
+}
+
+.survey-form textarea {
+resize: vertical;
+min-height: 120px;
+}
+
+.survey-form input::placeholder,
+.survey-form textarea::placeholder {
+color: rgba(255, 255, 255, 0.82);
+}
+
+.survey-form input:focus,
+.survey-form select:focus,
+.survey-form textarea:focus {
+outline: 2px solid #8bea9d;
+outline-offset: 2px;
+background: rgba(45, 100, 58, 0.68);
+}
+
+.survey-form .survey-link {
+border: 0;
+cursor: pointer;
+font: inherit;
+margin-top: 10px;
+}
+</style>
